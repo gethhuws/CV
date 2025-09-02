@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gethin Huws - Paid Media Manager</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            background: #fff;
+            color: #3c4043;
+            line-height: 1.4;
+        }
+        
+        .header {
+            padding: 20px;
+            border-bottom: 1px solid #dadce0;
+            background: #fff;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        .search-container {
+            max-width: 600px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+        
+        .logo {
+            font-size: 28px;
+            font-weight: normal;
+            color: #4285f4;
+            text-decoration: none;
+        }
+        
+        .search-box {
+            flex: 1;
+            max-width: 484px;
+            position: relative;
+        }
+        
+        .search-input {
+            width: 100%;
+            padding: 12px 45px 12px 16px;
+            border: 1px solid #dfe1e5;
+            border-radius: 24px;
+            font-size: 16px;
+            outline: none;
+            box-shadow: 0 2px 5px 1px rgba(64,60,67,.16);
+        }
+        
+        .search-icons {
+            position: absolute;
+            right: 12px;
+            top: 50%;
+            transform: translateY(-50%);
+            display: flex;
+            gap: 8px;
+        }
+        
+        .icon {
+            width: 20px;
+            height: 20px;
+            cursor: pointer;
+            opacity: 0.6;
+        }
+        
+        .nav {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 0 20px;
+            border-bottom: 1px solid #dadce0;
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 32px;
+            padding: 12px 0;
+        }
+        
+        .nav-link {
+            color: #5f6368;
+            text-decoration: none;
+            font-size: 14px;
+            padding-bottom: 12px;
+            border-bottom: 3px solid transparent;
+        }
+        
+        .nav-link.active {
+            color: #1a73e8;
+            border-bottom-color: #1a73e8;
+        }
+        
+        .results-info {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 16px 20px 0;
+            font-size: 14px;
+            color: #70757a;
+        }
+        
+        .results-container {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        .result {
+            margin-bottom: 36px;
+        }
+        
+        .result-url {
+            font-size: 14px;
+            color: #202124;
+            line-height: 1.3;
+            margin-bottom: 3px;
+        }
+        
+        .result-title {
+            font-size: 20px;
+            color: #1a0dab;
+            text-decoration: none;
+            line-height: 1.3;
+            display: block;
+            margin-bottom: 3px;
+        }
+        
+        .result-title:hover {
+            text-decoration: underline;
+        }
+        
+        .result-description {
+            font-size: 14px;
+            color: #4d5156;
+            line-height: 1.58;
+        }
+        
+        .highlight {
+            font-weight: bold;
+        }
+        
+        .ad-label {
+            display: inline-block;
+            background: #fff;
+            border: 1px solid #dadce0;
+            border-radius: 2px;
+            padding: 1px 6px;
+            font-size: 11px;
+            color: #5f6368;
+            margin-right: 8px;
+            margin-bottom: 4px;
+        }
+        
+        .ad-result {
+            border: 1px solid #f8f9fa;
+            border-left: 3px solid #fbbc04;
+            padding: 16px;
+            margin-bottom: 16px;
+            background: #fefefe;
+            border-radius: 4px;
+        }
+        
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 8px;
+            margin: 8px 0;
+        }
+        
+        .skill-tag {
+            background: #f1f3f4;
+            padding: 4px 8px;
+            border-radius: 16px;
+            font-size: 12px;
+            text-align: center;
+            color: #3c4043;
+        }
+        
+        @media (max-width: 768px) {
+            .search-container {
+                flex-direction: column;
+                gap: 10px;
+            }
+            
+            .nav-links {
+                overflow-x: auto;
+                white-space: nowrap;
+            }
+            
+            .results-container,
+            .results-info,
+            .nav {
+                padding-left: 16px;
+                padding-right: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="search-container">
+            <a href="#" class="logo">Google</a>
+            <div class="search-box">
+                <input type="text" class="search-input" value="hire gethin huws paid media manager chester uk" readonly>
+                <div class="search-icons">
+                    <svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
+                    </svg>
+                    <svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="nav">
+        <div class="nav-links">
+            <a href="#" class="nav-link active">All</a>
+            <a href="#" class="nav-link">Images</a>
+            <a href="#" class="nav-link">Videos</a>
+            <a href="#" class="nav-link">News</a>
+            <a href="#" class="nav-link">Maps</a>
+            <a href="#" class="nav-link">More</a>
+        </div>
+    </div>
+    
+    <div class="results-info">
+        About 847,000 results (0.58 seconds)
+    </div>
+    
+            <div class="results-container">
+        <!-- Ad Result -->
+        <div class="ad-result">
+            <span class="ad-label">Ad</span>
+            <div class="result-url">linkedin.com/in/gethinhuws</div>
+            <a href="#" class="result-title">Gethin Huws - Paid Media Manager | Chester, UK</a>
+            <div class="result-description">
+                <span class="highlight">Paid Media Manager</span> managing £1M+ annual ad spend across 20 client accounts. Delivered 40% revenue increases and 49% CPA reductions. Available for new opportunities. Email: gethhuws@gmail.com | Phone: 07547121904
+            </div>
+        </div>
+        
+        <!-- Regular Results -->
+        <div class="result">
+            <div class="result-url">gethinhuws.com › current-role</div>
+            <a href="#" class="result-title">Current Role: Paid Media Manager at Platform 81</a>
+            <div class="result-description">
+                <strong>Paid Media Manager</strong> at Platform 81 (April 2025 - Present)<br>
+                • Managing £1M+ annual ad spend across 20 client accounts<br>
+                • Led transition of 15+ new accounts during company acquisition<br>
+                • Delivered 40.1% revenue increase YoY for key e-commerce client with 496% peak ROAS<br>
+                • Built robust tracking solutions using Zapier, WhatConverts, and Salesforce
+            </div>
+        </div>
+        
+        <div class="result">
+            <div class="result-url">gethinhuws.com › experience</div>
+            <a href="#" class="result-title">Professional Experience - Gethin Huws PPC Specialist</a>
+            <div class="result-description">
+                <strong>Paid Media Manager</strong> at This Digital (Jan 2024-Mar 2025)<br>
+                • Restructured £40K monthly account achieving 54% revenue increase and 10% ROAS improvement<br>
+                • Architected advanced GA4 tracking and Looker Studio reporting infrastructure<br>
+                <strong>Junior Paid Media Manager</strong> - Progressed to senior role within 12 months<br>
+                • Conducted account audits identifying £10K+ monthly optimisation opportunities
+            </div>
+        </div>
+        
+        <div class="result">
+            <div class="result-url">gethinhuws.com › skills</div>
+            <a href="#" class="result-title">Core Skills & Platforms - Chester PPC Expert</a>
+            <div class="result-description">
+                <strong>Platforms:</strong> Google Ads, Meta Ads, Microsoft Advertising, Google Analytics 4, Zapier, WhatConverts, Salesforce<br>
+                <strong>Expertise:</strong> Account Restructuring, Feed Optimisation, Cross-Platform Strategy, Performance Analysis, Tracking Solutions<br>
+                <div class="skills-grid">
+                    <div class="skill-tag">Google Ads</div>
+                    <div class="skill-tag">Meta Ads</div>
+                    <div class="skill-tag">Microsoft Ads</div>
+                    <div class="skill-tag">GA4</div>
+                    <div class="skill-tag">Account Restructuring</div>
+                    <div class="skill-tag">Feed Optimisation</div>
+                    <div class="skill-tag">Cross-Platform Strategy</div>
+                    <div class="skill-tag">Tracking Solutions</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="result">
+            <div class="result-url">gethinhuws.com › achievements</div>
+            <a href="#" class="result-title">Key Achievements: Proven PPC Results</a>
+            <div class="result-description">
+                <strong>E-Commerce Transformation:</strong> 40.1% revenue increase, 496% peak ROAS, 24% conversion improvement<br>
+                <strong>Lead Generation Success:</strong> Reduced CPA by 49.6% from £117 to £59, achieved 340% lead volume increase<br>
+                <strong>Multi-Account Portfolio:</strong> Successfully managed company acquisition transition across 20 accounts while maintaining performance
+            </div>
+        </div>
+        
+        <div class="result">
+            <div class="result-url">gethinhuws.com › about</div>
+            <a href="#" class="result-title">About Gethin Huws - Chester Based PPC Professional</a>
+            <div class="result-description">
+                Experienced <span class="highlight">Paid Media Manager</span> with £1M+ annual ad spend responsibility. Specialist in Google Ads, Meta, and Microsoft platforms with proven ability to scale e-commerce and B2B campaigns. Based in Chester, UK. Contact: gethhuws@gmail.com | Phone: 07547121904
+            </div>
+        </div>
+        
+        <div class="result">
+            <div class="result-url">gethinhuws.com › background</div>
+            <a href="#" class="result-title">Career Background - From Operations to PPC Excellence</a>
+            <div class="result-description">
+                <strong>Operations Manager</strong> at Chalk Coffee (2019-2022)<br>
+                • Spearheaded digital transformation introducing PPC advertising generating 20%+ revenue increase<br>
+                • Progressed to full P&L responsibility managing budget forecasting and strategic planning<br>
+                <strong>Education:</strong> BA Media & Communication Studies (2:1) - Aberystwyth University (2011-2014)
+            </div>
+        </div>
+        
+        <div class="result">
+            <div class="result-url">gethinhuws.com › case-studies</div>
+            <a href="#" class="result-title">Case Studies - Strategic PPC Optimisation Results</a>
+            <div class="result-description">
+                <strong>Strategic E-Commerce Account:</strong> Complete campaign restructure and feed optimisation delivering 40.1% revenue increase<br>
+                <strong>Lead Generation Client:</strong> Advanced audience segmentation reduced CPA by 49.6% while increasing lead volume by 340%<br>
+                <strong>Portfolio Management:</strong> Seamlessly transitioned 15+ accounts during acquisition while improving performance
+            </div>
+        </div>
+        
+        <div class="result">
+            <div class="result-url">gethinhuws.com › industries</div>
+            <a href="#" class="result-title">Industry Experience - E-commerce, SaaS, B2B Specialist</a>
+            <div class="result-description">
+                Proven expertise across multiple verticals: <span class="highlight">E-commerce</span>, SaaS, B2B, and Lead Generation campaigns. Track record of delivering exceptional ROAS and CPA improvements across diverse client portfolios with focus on data-driven optimisation strategies.
+            </div>
+        </div>
+    </div>
+</body>
+</html>
